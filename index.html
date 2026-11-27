@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careerport — Want to think less and do more?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" data-nav="home">
+          <span class="brand-text">Careerport</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary">
+          <button class="nav-link" data-nav="universe">Explore Careers</button>
+          <button class="nav-link" data-nav="assessment">Career Assessment</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app-root" class="main-content" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong>Careerport</strong></div>
+        <div class="footer-links">
+          <button class="link-btn" data-nav="universe">Explore Careers</button>
+          <button class="link-btn" data-nav="assessment">Career Assessment</button>
+          <button class="link-btn" data-nav="compare">Compare</button>
+          <button class="link-btn" data-nav="roadmap">Saved</button>
+          <button class="link-btn" data-nav="research">R&amp;D Sources</button>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
