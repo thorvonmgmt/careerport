@@ -3160,3 +3160,238 @@ h1, h2, h3 {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   MOBILE RESPONSIVENESS & TOUCH POLISH (<= 640px)
+   ========================================================= */
+html,
+body {
+  overflow-x: hidden;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Header & Footer */
+  .header-inner {
+    min-height: 58px;
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 1.08rem;
+  }
+
+  .main-nav {
+    gap: 4px;
+  }
+
+  .nav-link {
+    font-size: 0.82rem;
+    padding: 8px 11px;
+    min-height: 38px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  /* Prevent iOS zoom on form inputs */
+  .search-input,
+  .filter-field select {
+    font-size: 16px;
+  }
+
+  /* Hero */
+  .art-hero {
+    padding: 28px 0 40px;
+  }
+
+  .poster-row {
+    gap: 12px;
+  }
+
+  .poster-r1 { padding-left: 0; }
+  .poster-r3 { padding-left: 4%; gap: 20px; }
+  .poster-r4 { padding-right: 4%; }
+
+  .poster-word {
+    font-size: clamp(2.35rem, 12vw, 3.6rem);
+  }
+
+  .art-hero-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .art-hero-cta-row {
+    width: 100%;
+  }
+
+  .art-hero-cta-row .btn-brutal {
+    width: 100%;
+    justify-content: center;
+    min-height: 46px;
+  }
+
+  .art-hero-figure {
+    align-self: flex-end;
+  }
+
+  .walking-svg {
+    width: 92px;
+  }
+
+  /* Humanities */
+  .art-humanities {
+    padding: 44px 0 56px;
+  }
+
+  .news-masthead {
+    font-size: 0.64rem;
+    margin-bottom: 28px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .hum-stack-front {
+    padding: 22px 18px 24px;
+    box-shadow: 4px 4px 0 #7c2d12;
+  }
+
+  .hum-giant-char {
+    font-size: 3.4rem;
+  }
+
+  /* Commerce */
+  .art-commerce {
+    padding: 56px 0 68px;
+  }
+
+  .com-top-rule {
+    margin-bottom: 36px;
+  }
+
+  .mono-word-top,
+  .mono-word-bot {
+    font-size: clamp(1.65rem, 8.5vw, 2.2rem);
+  }
+
+  .mono-notch {
+    width: 44%;
+    height: 18px;
+  }
+
+  .mono-micro-row {
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+
+  /* Science */
+  .art-science {
+    padding: 52px 0;
+  }
+
+  .sci-svg {
+    max-width: 220px;
+  }
+
+  /* Unconventional Red Poster */
+  .art-red-poster {
+    padding: 52px 0;
+  }
+
+  .red-poster-header {
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+
+  .red-piece {
+    flex: 1 1 100%;
+    padding: 16px 18px;
+    font-size: 1.08rem;
+  }
+
+  /* Explore by Interest */
+  .art-interests {
+    padding: 52px 0 64px;
+  }
+
+  .typo-word-btn {
+    padding: 14px 4px;
+  }
+
+  .typo-word {
+    font-size: clamp(2.1rem, 11vw, 3.2rem);
+  }
+
+  /* Explore Careers, Capsules, Tools & Career Pages */
+  .tools-strip {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 8px 10px;
+  }
+
+  .tools-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tool-pill {
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+
+  .folder-grid,
+  .layered-grid,
+  .capsule-grid,
+  .storage-grid,
+  .career-detail-grid,
+  .edu-tiers-grid,
+  .filter-grid,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .career-hero {
+    padding: 20px 16px;
+    gap: 18px;
+  }
+
+  .career-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 10px;
+  }
+
+  .career-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .career-tab-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Assessment Quiz */
+  .quiz-pill-card {
+    padding: 13px 14px;
+    min-height: 52px;
+    font-size: 0.95rem;
+  }
+
+  .quiz-nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
